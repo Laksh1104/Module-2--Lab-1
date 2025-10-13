@@ -14,7 +14,7 @@ public class GetToken {
     public static void main(String[] args) throws IOException {
         GetExample example = new GetExample();
 
-        String gradeAPISignUpURL = "https://grade-apis.panchen.ca/signUp?username=laksh2411";
+        String gradeAPISignUpURL = "https://grade-apis.panchen.ca/signUp?username=lakshb2411";
         // TODO Task 1: use the run method to get your Grade API token (or obtain your token through a web browser).
         String response = "";
         response = example.run(gradeAPISignUpURL);

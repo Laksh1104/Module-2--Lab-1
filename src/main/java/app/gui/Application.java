@@ -366,7 +366,7 @@ public class Application {
 
                 try {
                     final float topGrade = getTopGradeUseCase.getTopGrade(course);
-                    JOptionPane.showMessageDialog(jFrame, "Average Grade: " + topGrade);
+                    JOptionPane.showMessageDialog(jFrame, "Top Grade: " + topGrade);
                     courseField.setText("");
                 }
                 catch (JSONException ex) {
